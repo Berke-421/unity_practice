@@ -1,0 +1,12 @@
+# Crouch
+- Unity'de crouch, karakterin çömelme (eğilme) mekaniğidir. Unity'nin hazır bir özelliği değil, geliştiricinin oluşturduğu bir oyun mekaniğidir.
+- Crouch, oyuncunun giriş (input) almasıyla karakterin normal duruşundan çömelme duruşuna geçtiği hareket mekaniğidir. Bu geçiş sırasında karakterin fiziksel boyutları, hareket özellikleri ve animasyon durumu değiştirilerek daha alçak bir pozisyonda hareket etmesi sağlanır.
+- Bu mekanik, karakterin fiziksel yüksekliğini, hareket özelliklerini ve animasyon durumunu değiştirerek dar alanlardan geçme, siper alma, gizlilik veya farklı oynanış senaryolarını mümkün kılar.
+- Unity'de crouch (çömelme), bir karakterin boyunu kısaltarak alanlarda eğilmesini veya altından geçmesini sağlayan temel bir oyun dinamiğidir.
+- Genellikle 1. şahıs (FPS) veya 3. şahıs (TPS) oyunlarda karakterin Karakter Kontrolcüsü (Character Controller) veya Collider (çarpışma kutusu) yükseklik değerini kod aracılığıyla düşürerek gerçekleştirilir.
+- karakter:
+  - Çömelme animasyonuna geçer.
+  - Boyu kısalır (Collider yüksekliği azaltılır).
+  - Hareket hızı düşer.
+  - Ayağa kalkamayacağı dar alanlara girebilir.
+  - Bazı oyunlarda görünürlüğü veya düşmanların algılama ihtimali azalır.

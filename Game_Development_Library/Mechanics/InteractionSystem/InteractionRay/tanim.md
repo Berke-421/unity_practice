@@ -1,0 +1,18 @@
+# InteractionRay
+- Türkçede "Etkileşim Işını" demektir. Oyuncunun baktığı yönde gönderilen ve etkileşime girilebilecek nesneyi tespit eden ışını ifade eder.
+- Raycast tabanlı etkileşim, oyuncunun belirli bir noktadan belirli bir yöne gönderdiği ışının çarptığı nesneyle etkileşime girmesini sağlayan sistemdir.
+- Oyuncunun hangi nesneye baktığını veya hangi nesneyi hedeflediğini tespit eder. Oyuncu etkileşim tuşuna bastığında, ışının algıladığı nesne üzerinde tanımlanmış etkileşim işlemi gerçekleştirilebilir.
+- Oyuncunun etkileşime girebileceği nesneyi belirlemektir. Örneğin oyuncunun önünde bir kapı, bir masa ve bir bilgisayar bulunabilir. Raycast ışını bilgisayara çarpıyorsa sistem bilgisayarı hedeflenen nesne olarak belirleyebilir. Oyuncu F tuşuna bastığında bilgisayar kullanılabilir.
+- Nerede kullanılır? Özellikle oyuncunun belirli bir nesneye bakarak etkileşime girmesinin istendiği oyunlarda kullanılır. Örneğin:
+  - Kapı açma ve kapatma.
+  - Yerdeki eşyaları toplama.
+  - Silah veya nesne alma.
+  - NPC ile konuşma başlatma.
+  - Bilgisayar, terminal ve düğme kullanma.
+  - Çekmece, dolap ve sandık açma.
+- Örnek çalışma mantığı:
+  - Oyuncu kamerayı bir kapıya yöneltir.
+  - Sistem kameranın baktığı yönde bir Raycast gönderir.
+  - Raycast kapıya çarpar ve sistem kapıyı hedeflenen nesne olarak belirler.
+  - Oyuncu F tuşuna basar.
+  - Kapının etkileşim davranışı çalıştırılır ve kapı açılır.
